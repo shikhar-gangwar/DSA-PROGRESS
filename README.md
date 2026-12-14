@@ -179,12 +179,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0067-add-binary) |
+| [0338-counting-bits](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0338-counting-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0070-climbing-stairs) |
+| [0338-counting-bits](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/shikhar-gangwar/DSA-PROGRESS/tree/master/0877-stone-game) |
